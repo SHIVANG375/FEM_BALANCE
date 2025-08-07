@@ -1,0 +1,97 @@
+.dashboard-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: #0a0a0a;
+  color: white;
+  padding: 50px;
+  box-sizing: border-box;
+}
+
+.left-panel {
+  width: 40%;
+  text-align: left;
+  padding: 20px;
+}
+
+.left-panel h1 {
+  font-size: 3rem;
+  color: #ff4a75;
+}
+
+.left-panel p {
+  font-size: 1.5rem;
+  color: #d0d0d0;
+}
+
+.right-panel {
+  width: 50%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.circular-tracker {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+}
+
+.progress-ring {
+  width: 100%;
+  height: 100%;
+}
+
+.background-circle {
+  fill: none;
+  stroke: #333;
+  stroke-width: 10;
+}
+
+.progress-circle {
+  fill: none;
+  stroke: #ff4a75;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  transition: stroke-dashoffset 0.5s ease-in-out;
+}
+
+.tracker-text {
+  fill: white;
+  font-size: 18px;
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.pcos-status {
+  margin-top: 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00ff00;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .dashboard-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+  }
+
+  .circular-tracker {
+    width: 250px;
+    height: 250px;
+  }
+}
